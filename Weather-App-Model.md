@@ -13,7 +13,7 @@
 * Program's entry point.
 * Responsible for starting JavaFX.
 
-# Weather Class
+# WeatherController Class
 * Contains all the logic for using the City, CityWeather, and CitySaver logic.
 
 
