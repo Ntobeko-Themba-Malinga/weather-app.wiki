@@ -6,14 +6,14 @@
 # CityWeather Class
 * Gets a city's weather by making a call to the Open Weather API.
 
-# CitySaver
+# CitySaver Class
 * Saves a city to the database.
 
-# Weather 
+# Weather Class
 * Program's entry point.
 * Responsible for starting JavaFX.
 
-# Weather
+# Weather Class
 * Contains all the logic for using the City, CityWeather, and CitySaver logic.
 
 
